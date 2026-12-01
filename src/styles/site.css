@@ -801,23 +801,11 @@ html.lenis,html.lenis body{height:auto}
 @keyframes cta-pulse{0%{box-shadow:0 0 0 0 rgba(254,188,17,.55)}75%,100%{box-shadow:0 0 0 14px rgba(254,188,17,0)}}
 .call svg{color:currentColor}
 
-/* hero desktop (16/11, Adryan's boss: the wide photo looked low quality and did not say "five or fifty"):
-   two tall phone photos side by side on the right, shown near their own size so they stay sharp, the kid
-   with his coach and the older student; the ink fades over the left edge of the first one into the copy */
-.hero__older{display:none}
+/* hero (Adryan 01/12): one photo behind the whole card on desktop too, from the academy's Drive: the kids class
+   under the ALLIANCE JIU JITSU | BRENTWOOD lettering, held to its left edge so the lettering reads whole and the
+   class stands right of the copy; the ink comes up from the bottom left. */
 @media (min-width:900px){
-  .hero__film{left:auto;width:52%;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--k)}
-  .hero__film img,.hero__older{display:block;width:100%;height:100%;min-height:0;object-fit:cover;transform-origin:50% 50%}
-  .hero__film picture img{object-position:42% 40%}
-  .hero__older{object-position:80% 40%}
-  .hero__film::before{background:linear-gradient(90deg,rgba(11,11,12,.9) 0,rgba(11,11,12,.45) 14%,rgba(11,11,12,0) 30%),linear-gradient(0deg,rgba(11,11,12,.5) 0,rgba(11,11,12,0) 26%)}
+  .hero__film img{object-position:0% 40%;transform-origin:60% 45%}
+  .hero__film::before{background:linear-gradient(0deg,rgba(11,11,12,.9) 0,rgba(11,11,12,.66) 30%,rgba(11,11,12,.15) 58%,rgba(11,11,12,0) 74%),linear-gradient(90deg,rgba(11,11,12,.75) 0,rgba(11,11,12,.35) 40%,rgba(11,11,12,0) 62%)}
 }
-@media (min-width:900px){
-  .hero__film{width:47%;grid-template-rows:100%}
-  .hero__film picture img{grid-area:1/1}
-  .hero__older{grid-area:1/2}
-}
-@media (min-width:900px){
-  .hero__film picture img{object-position:30% 40%}
-  .hero__film::before{background:linear-gradient(90deg,rgba(11,11,12,.85) 0,rgba(11,11,12,0) 12%),linear-gradient(0deg,rgba(11,11,12,.45) 0,rgba(11,11,12,0) 22%)}
-}
+@media (max-width:899px){.hero__film img{object-position:50% 0}}

@@ -74,6 +74,16 @@ export const IMG = {
     "h": 644,
     "sm": 820
   },
+  "hero_mat": {
+    "w": 1920,
+    "h": 1080,
+    "sm": 820
+  },
+  "hero_mat_tall": {
+    "w": 1080,
+    "h": 2038,
+    "sm": 820
+  },
   "hipthrow1": {
     "w": 1200,
     "h": 907,

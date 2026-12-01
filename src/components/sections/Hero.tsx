@@ -6,10 +6,9 @@ import { Cta } from '../ui/Cta'
 import { Photo } from '../ui/Photo'
 
 /**
- * The hero: a black card on the white page, the copy on the left and, on desktop, two tall photos on the
- * right: a coach tying a kid's belt and an older student smiling on the mat (16/11: five or fifty). No pin and no flipbook (Adryan, 12/11:
- * the flipbook idea did not work in practice). The photo settles in from a slight zoom as the copy rises.
- * Phones: the photo is a band on top, the text below, the button on the first screen.
+ * The hero: a black card on the white page, one photo behind the whole card (Adryan 01/12) and the copy on
+ * its dark foot. No pin and no flipbook (Adryan, 12/11: the flipbook idea did not work in practice). The photo
+ * settles in from a slight zoom as the copy rises. Phones: a vertical crop of the same photo, copy centred.
  */
 export function Hero() {
   const root = useRef<HTMLElement>(null)
@@ -26,10 +25,8 @@ export function Hero() {
         <div className="hero__film">
           <picture>
             <source media="(max-width: 899px)" srcSet={`${HERO.tall.src.replace(/\.webp$/, '-sm.webp')} ${HERO.tall.sm}w, ${HERO.tall.src} ${HERO.tall.w}w`} sizes="100vw" width={HERO.tall.w} height={HERO.tall.h} />
-            <Photo photo={HERO.photo} eager sizes="(min-width: 900px) 30vw, 100vw" />
+            <Photo photo={HERO.photo} eager sizes="(min-width: 900px) min(100vw, 1240px), 100vw" />
           </picture>
-          {/* desktop only: the older end of the room beside the kid (the copy says five or fifty) */}
-          <img className="hero__older" src={HERO.older.src} srcSet={`${HERO.older.src.replace(/\.webp$/, '-sm.webp')} ${HERO.older.sm}w, ${HERO.older.src} ${HERO.older.w}w`} sizes="30vw" width={HERO.older.w} height={HERO.older.h} alt={HERO.older.alt} decoding="async" />
         </div>
         <div className="hero__copy">
           <div className="hero__in">

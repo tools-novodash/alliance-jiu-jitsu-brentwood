@@ -39,12 +39,11 @@ export const HERO = {
   h1b: 'trains here.',
   sub: 'Ricardo Barros opened this academy in 2007 because he wanted one room where everyone in a family could train. Kids from five, teens from eleven, adults of every level, six days a week.',
   micro: 'Adults get a private intro lesson. Kids join a normal class.',
-  // desktop (16/11, Adryan's boss: the wide photo looked low quality and did not say "five or fifty"):
-  // two tall photos side by side, the young end and the older end of the room
-  photo: img('ig_belt_kid', "A coach tying a young student's belt on the mats at Alliance Jiu Jitsu Brentwood"),
-  older: img('ig_mat_smile', 'A smiling man in a black gi kneeling beside two training partners on the mats'),
-  // phones only (Adryan 12/11: a more vertical photo there): a coach tying a kid's belt
-  tall: img('ig_belt_kid', "A coach tying a young student's belt on the mats at Alliance Jiu Jitsu Brentwood"),
+  // one photo across the whole card (Adryan 01/12, from the academy's Drive): the kids class on the mat under the
+  // ALLIANCE JIU JITSU | BRENTWOOD lettering. Phones get a vertical one from the same class, the coach from behind.
+  // No adult whose face shows: Connor and Abigail left in 12/2026 and appear in most of the Drive's photos.
+  photo: img('hero_mat', 'A kids class in blue Alliance gis on the mats at Alliance Jiu Jitsu Brentwood'),
+  tall: img('hero_mat_tall', 'A coach with two young students in blue Alliance gis on the mats at Alliance Jiu Jitsu Brentwood'),
 }
 
 /* ── programs ── */
