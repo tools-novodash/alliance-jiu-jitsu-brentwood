@@ -144,9 +144,7 @@ export const HEAD = {
   ] as const,
 }
 export const TEAM = [
-  { name: 'Connor Ohai', belt: 'Black belt, 2022', from: 'from Ricardo', photo: img('connor_ohai', 'Connor Ohai, black belt instructor'), text: 'Started at twelve, was helping teach by thirteen. A shy kid who was bullied, and jiu jitsu is what got him out of both.' },
   { name: 'Eric Rubio', belt: 'Black belt, 2023', from: 'from Ricardo', photo: img('eric_rubio', 'Eric Rubio, black belt instructor'), text: 'Training since 2010. His favorite students are beginners, the ones who walk in sure they are about to embarrass themselves.' },
-  { name: 'Abigail Gordon', belt: 'Brown belt', from: 'under Ricardo since 2005', photo: img('abigail_gordon', 'Abigail Gordon, brown belt instructor'), text: 'A special education teacher who adapts what she teaches to the student in front of her, and wants girls to feel the mat is theirs too.' },
 ]
 
 /* ── first class: one general path in four steps (Adryan 12/11: no tabs per audience) ── */
@@ -165,5 +163,5 @@ export const FAQ = [
   { q: 'My child is five. Is that too young?', a: 'Five is where the youngest kids class starts, ages 5 to 7, built around how long a six year old can hold their attention.' },
   { q: 'Can I stay and watch my kid?', a: 'Yes. Parents are welcome to sit and watch any class.' },
   { q: 'Do I have to compete?', a: 'No. Nobody has to compete to train here, and most people never do.' },
-  { q: 'Who teaches the classes?', a: 'Ricardo Barros and the coaches he trained: two black belts who earned the belt from him and a brown belt who has trained with him since 2005. At least one coach is on the mat for every class, most have two or three.' },
+  { q: 'Who teaches the classes?', a: 'Ricardo Barros, a black belt since 2003, and Eric Rubio, a black belt who earned the belt from him. Every class has a coach on the mat, the beginners class included.' },
 ]

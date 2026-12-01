@@ -13,10 +13,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const out = path.join(root, 'public', 'images')
 fs.mkdirSync(out, { recursive: true })
 const SOURCES = ['reference/current-site/images', 'reference/uploads'].map((d) => path.join(root, d)).filter((d) => fs.existsSync(d))
-const SKIP = /^(instagram|facebook)$/ // the old site's social icons
+const SKIP = /^(instagram|facebook|connor_ohai|abigail_gordon)$/ // the old site's social icons; Connor and Abigail left the academy (12/2026)
 // files Adryan prepared himself (12/11: the coach portraits, the kid cutout): copied as they are, one size,
 // never re-encoded (re-encoding blurs them; see the Cristyan coach cutout)
-const KEEP = /^(ricardo_barros|connor_ohai|eric_rubio|abigail_gordon|kid_cutout)$/
+const KEEP = /^(ricardo_barros|eric_rubio|kid_cutout)$/
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
 const key = (f) => path.basename(f).replace(/\.(jpe?g|png|webp)$/i, '').replace(/[^a-z0-9]+/gi, '_').replace(/^_|_$/g, '').toLowerCase()

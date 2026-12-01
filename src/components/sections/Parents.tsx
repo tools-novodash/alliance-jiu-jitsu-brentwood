@@ -5,7 +5,7 @@ import { motionOK } from '../../lib/motion'
 import { Cta, Tag } from '../ui/Cta'
 import { Mark } from '../ui/Logo'
 
-// Adryan's cutout (12/11): Connor with a Little Eagle, both in Alliance gis
+// Adryan's cutout (12/11, Ricardo since 12/2026): Ricardo with a young student, both in Alliance gis
 const COACH_KID = { src: '/images/coach-kid.webp', w: 1122, h: 1402 }
 
 /**
@@ -73,7 +73,7 @@ export function Parents() {
           <figure className="pa__kid">
             <span className="pa__fig">
               <Mark className="pa__logo" />
-              <img src={COACH_KID.src} width={COACH_KID.w} height={COACH_KID.h} alt="Coach Connor Ohai with a young student, both in Alliance gis" loading="lazy" decoding="async" />
+              <img src={COACH_KID.src} width={COACH_KID.w} height={COACH_KID.h} alt="Head coach Ricardo Barros with a young student, both in Alliance gis" loading="lazy" decoding="async" />
             </span>
           </figure>
         </div>

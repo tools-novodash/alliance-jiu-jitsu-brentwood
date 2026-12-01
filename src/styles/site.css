@@ -616,7 +616,14 @@ html.still .cta::after,html.still .sl{animation:none}
   .co__ph img{position:absolute;left:-50%;right:-50%;bottom:0;margin-inline:auto;width:auto;max-width:none;height:calc((100% + var(--pt)) * 1.1)} /* centred without translate: GSAP resets translate on the parallax */
 }
 
-/* ── the coach and kid cutout grown until Connor's head lines up with the progress card's top (Adryan 12/11):
+/* ── only Eric under Ricardo since Connor and Abigail left (Adryan 12/2026): on desktop one card alone across
+   the width looked odd, so the team row is hidden there; phones keep him, full width under Ricardo's card ── */
+@media (min-width:900px){.co__team{display:none}}
+@media (max-width:899px){
+  .co__cards{grid-auto-flow:row;grid-template-columns:minmax(0,1fr);grid-auto-columns:auto;overflow:visible;scroll-snap-type:none;margin-inline:0;padding:0}
+}
+
+/* ── the coach and kid cutout grown until the coach's head lines up with the progress card's top (Adryan 12/11):
    the figure spans the card's row, the photo stands on the section's bottom edge and is as tall as that
    row plus the section's bottom padding, divided by 0.97 (his hair starts 3% into the photo). ── */
 @media (min-width:900px){
@@ -744,7 +751,7 @@ html.lenis,html.lenis body{height:auto}
 
 /* For parents in one screen on desktop (Adryan 12/11: 100vh). Shorter paddings tied to the screen height and a
    tighter progress card; the section is at least one screen tall and any spare room goes above the title,
-   so the cutout keeps standing on the bottom edge and Connor's head stays level with the card's top. */
+   so the cutout keeps standing on the bottom edge and the coach's head stays level with the card's top. */
 @media (min-width:900px){
   .pa{--pb:clamp(36px,calc(5svh / var(--zs,1)),64px);display:flex;flex-direction:column;justify-content:flex-end;min-height:calc(100svh / var(--zs,1));padding-top:clamp(44px,calc(6.5svh / var(--zs,1)),84px)}
   .pa .head{margin-bottom:clamp(20px,calc(3svh / var(--zs,1)),40px)}

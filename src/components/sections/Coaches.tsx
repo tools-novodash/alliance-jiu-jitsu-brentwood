@@ -2,20 +2,18 @@ import { useRef } from 'react'
 import { HEAD, TEAM } from '../../data/site'
 import { gsap, lines, rise, useGSAP } from '../../lib/gsap'
 import { motionOK } from '../../lib/motion'
-import { useRail } from '../../lib/useRail'
 import { Cta, Tag } from '../ui/Cta'
-import { Icon } from '../ui/Icon'
 import { Mark } from '../ui/Logo'
 import { Photo } from '../ui/Photo'
 
 /**
  * Coaches, on ink (Fight Sports): Ricardo first and big, his photo standing on the bottom edge of the
  * block, his story on one side and the belts on the other (the Lobo professor layout). Under him,
- * the three coaches, cards of one width; phones swipe them.
+ * Eric's card, phones only (Adryan 12/2026: Connor and Abigail left; one card alone across the desktop
+ * width looked odd, stacked under Ricardo on a phone it does not).
  */
 export function Coaches() {
   const root = useRef<HTMLElement>(null)
-  const { ref, go, at, count } = useRail<HTMLUListElement>()
   useGSAP(() => {
     if (!motionOK()) return
     const el = root.current!
@@ -31,9 +29,9 @@ export function Coaches() {
         <div className="head head--row">
           <div>
             <Tag light>Coaches</Tag>
-            <h2 id="co-h" className="t t-1">Four coaches. <span className="hl">Two black belts <span className="t-ol">he made himself.</span></span></h2>
+            <h2 id="co-h" className="t t-1">Opened in 2007. <span className="hl">Still <span className="t-ol">his mat.</span></span></h2>
           </div>
-          <p className="lead lead--l">At least one coach is on the mat for every class, and most classes have two or three. The beginners class never runs without one.</p>
+          <p className="lead lead--l">Every class has a coach on the mat, the beginners class included.</p>
         </div>
 
         <article className="co__head" aria-label={`${HEAD.name}, ${HEAD.role}`}>
@@ -55,7 +53,7 @@ export function Coaches() {
         </article>
 
         <div className="co__team">
-          <ul className="co__cards rail" role="list" ref={ref}>
+          <ul className="co__cards" role="list">
             {TEAM.map((c) => (
               <li key={c.name} className="cc">
                 <div className="cc__ph"><Photo photo={c.photo} sizes="(min-width: 900px) 26vw, 74vw" /></div>
@@ -66,10 +64,6 @@ export function Coaches() {
               </li>
             ))}
           </ul>
-          <div className="rail-btns rail-btns--l">
-            <button type="button" className="sq sq--l" aria-label="Previous coach" onClick={() => go(-1)} disabled={at <= 0}><Icon name="prev" /></button>
-            <button type="button" className="sq sq--l" aria-label="Next coach" onClick={() => go(1)} disabled={at >= count - 1}><Icon name="next" /></button>
-          </div>
         </div>
       </div>
     </section>
